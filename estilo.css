@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.title {
+    width: auto;
+    top: 0;
+    color: beige;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 32px;
+}
